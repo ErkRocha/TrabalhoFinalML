@@ -1,0 +1,26 @@
+﻿Modelo,Parâmetros,Validação (média),Validação (desvio),Posição
+Random Forest,"max_depth=None, min_samples_leaf=5",0.8080,0.0157,1
+Random Forest,"max_depth=20, min_samples_leaf=5",0.8062,0.0154,2
+Random Forest,"max_depth=10, min_samples_leaf=3",0.8046,0.0193,3
+Random Forest,"max_depth=10, min_samples_leaf=1",0.8045,0.0191,4
+Random Forest,"max_depth=10, min_samples_leaf=5",0.8041,0.0175,5
+Random Forest,"max_depth=20, min_samples_leaf=3",0.8036,0.0119,6
+Random Forest,"max_depth=None, min_samples_leaf=3",0.8036,0.0128,7
+Random Forest,"max_depth=None, min_samples_leaf=1",0.8022,0.0124,8
+Random Forest,"max_depth=20, min_samples_leaf=1",0.8015,0.0120,9
+Regressão Logística,C=0.1,0.7757,0.0145,1
+Regressão Logística,C=10,0.7751,0.0142,2
+Regressão Logística,C=1,0.7743,0.0141,3
+Regressão Logística,C=0.01,0.7733,0.0162,4
+SVM RBF,"C=1, gamma=scale",0.8025,0.0187,1
+SVM RBF,"C=3, gamma=0.05",0.8017,0.0154,2
+SVM RBF,"C=1, gamma=0.05",0.8014,0.0194,3
+SVM RBF,"C=3, gamma=scale",0.8012,0.0162,4
+SVM RBF,"C=0.5, gamma=scale",0.7990,0.0194,5
+SVM RBF,"C=10, gamma=0.05",0.7987,0.0149,6
+SVM RBF,"C=10, gamma=scale",0.7982,0.0164,7
+SVM RBF,"C=10, gamma=0.01",0.7981,0.0201,8
+SVM RBF,"C=0.5, gamma=0.05",0.7955,0.0210,9
+SVM RBF,"C=3, gamma=0.01",0.7885,0.0188,10
+SVM RBF,"C=1, gamma=0.01",0.7826,0.0192,11
+SVM RBF,"C=0.5, gamma=0.01",0.7786,0.0187,12

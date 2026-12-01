@@ -1,0 +1,11 @@
+﻿Segmento,Valor,Regressão Logística,Random Forest,SVM RBF,Passageiros
+Sono criogênico,Ausente,0.7926,0.8387,0.8295,217
+Sono criogênico,Não,0.7518,0.8014,0.7924,5439
+Sono criogênico,Sim,0.8176,0.8179,0.8186,3037
+Gasto zero,Desconhecido,0.6441,0.7119,0.6441,59
+Gasto zero,Não,0.7651,0.8135,0.8071,5040
+Gasto zero,Sim,0.7930,0.8022,0.7986,3594
+Planeta de origem,Ausente,0.7861,0.8109,0.7960,201
+Planeta de origem,Earth,0.7066,0.7297,0.7208,4602
+Planeta de origem,Europa,0.8710,0.9179,0.9226,2131
+Planeta de origem,Mars,0.8403,0.8800,0.8715,1759

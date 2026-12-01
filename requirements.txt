@@ -1,0 +1,14 @@
+# Testado com Python 3.11 e 3.12. As versões das bibliotecas de análise seguem as do Google Colab.
+pandas==2.2.2
+numpy==2.0.2
+scipy==1.17.1
+scikit-learn==1.6.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+matplotlib==3.10.0
+
+# Para executar o notebook fora do Colab
+jupyter==1.1.1
+notebook==7.6.5
+ipykernel==7.4.0
+nbconvert==7.17.2

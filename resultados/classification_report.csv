@@ -1,0 +1,10 @@
+﻿Modelo,Classe,Precisão,Revocação,F1,Suporte
+Regressão Logística,False,0.7826,0.7592,0.7707,4315
+Regressão Logística,True,0.7695,0.7921,0.7806,4378
+Regressão Logística,macro avg,0.7760,0.7757,0.7757,8693
+Random Forest,False,0.8042,0.8109,0.8075,4315
+Random Forest,True,0.8121,0.8054,0.8087,4378
+Random Forest,macro avg,0.8081,0.8081,0.8081,8693
+SVM RBF,False,0.8114,0.7845,0.7977,4315
+SVM RBF,True,0.7943,0.8202,0.8071,4378
+SVM RBF,macro avg,0.8028,0.8024,0.8024,8693

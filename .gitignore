@@ -8,3 +8,6 @@ sample_submission.csv
 .venv/
 __pycache__/
 .ipynb_checkpoints/
+
+# Cópia executada gerada pelo comando do README
+executado.ipynb
