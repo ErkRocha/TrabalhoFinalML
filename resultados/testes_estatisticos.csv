@@ -1,0 +1,4 @@
+﻿Comparação (A × B),Diferença média A − B,t corrigido,p (t corrigido),Só A acerta,Só B acerta,p (McNemar),Conclusão (5%)
+Regressão Logística × Random Forest,-0.0323,-3.5197,0.0245,342,623,0.0000,diferença significativa
+Regressão Logística × SVM RBF,-0.0268,-2.8404,0.0468,211,443,0.0000,diferença significativa
+Random Forest × SVM RBF,0.0056,1.2188,0.2899,308,259,0.0437,inconclusivo (os testes discordam)

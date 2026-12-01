@@ -10,7 +10,7 @@ O desafio do Kaggle [Spaceship Titanic](https://www.kaggle.com/competitions/spac
 |---|---|
 | `spaceship_titanic.ipynb` | Notebook completo: 1. Análise exploratória, 2. Pré-processamento, 3. Modelos, 4. Comparação, 5. Submissões |
 | `submissions/` | Arquivos enviados ao Kaggle: `logreg.csv`, `random_forest.csv`, `svm_rbf.csv` |
-| `resultados/` | Tabelas em CSV: resultados, busca de hiperparâmetros, `classification_report`, acurácia por segmento e importância dos atributos |
+| `resultados/` | Tabelas em CSV: resultados, busca de hiperparâmetros, `classification_report`, acurácia por segmento, importância dos atributos e testes estatísticos |
 | `figuras/` | Gráficos em PNG usados no relatório |
 | `requirements.txt` | Versões das bibliotecas usadas |
 
@@ -50,5 +50,7 @@ Acurácia média nas 5 divisões de validação (semente 42):
 A tabela completa, com o tempo de treino, fica em `resultados/resultados.csv`. O tempo muda conforme a máquina; os demais números se repetem a cada execução.
 
 No Kaggle, as três notas ficaram dentro de um desvio padrão da validação, o que indica que a validação por grupo estimou bem o desempenho em dados novos. A SVM teve a melhor nota pública e superou a Random Forest por pouco, que tinha liderado a validação. A diferença entre as duas (0,09 ponto) é bem menor que o desvio padrão. A Random Forest foi a que mais caiu (cerca de 1,2 ponto), o que combina com a maior distância entre treino e validação.
+
+**Comparação estatística** (`resultados/testes_estatisticos.csv`): as técnicas foram comparadas aos pares com o teste t pareado corrigido de Nadeau e Bengio, sobre as 5 divisões, e com o teste de McNemar exato, sobre as previsões *out-of-fold*. As duas técnicas não lineares superam a Regressão Logística com diferença significativa nos dois testes (p < 0,05). Entre a Random Forest e a SVM o resultado é inconclusivo: o teste t corrigido não encontra diferença (p = 0,29), e o McNemar fica no limite (p = 0,044). Isso é coerente com a inversão da ordem entre as duas no Kaggle.
 
 **Limitação:** a busca de hiperparâmetros e a avaliação final usam as mesmas divisões, então a acurácia de validação tende a sair um pouco otimista. A pontuação pública do Kaggle serve como conferência independente.

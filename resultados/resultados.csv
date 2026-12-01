@@ -1,5 +1,5 @@
 ﻿Modelo,Treino,Validação (média),Validação (desvio),Tempo de treino (s),Hiperparâmetros,Kaggle
-Referência (Dummy),0.5041,0.4945,0.0103,0.0023,—,
-Regressão Logística,0.7771,0.7757,0.0145,0.0583,C=0.1,0.78045
-Random Forest,0.8786,0.808,0.0157,1.8534,"max_depth=None, min_samples_leaf=5",0.79635
-SVM RBF,0.8175,0.8025,0.0187,1.0648,"C=1, gamma=scale",0.79728
+Referência (Dummy),0.5041,0.4945,0.0103,0.0013,—,
+Regressão Logística,0.7771,0.7757,0.0145,0.0466,C=0.1,0.78045
+Random Forest,0.8786,0.808,0.0157,1.6655,"max_depth=None, min_samples_leaf=5",0.79635
+SVM RBF,0.8175,0.8025,0.0187,0.9813,"C=1, gamma=scale",0.79728
