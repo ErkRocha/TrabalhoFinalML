@@ -1,0 +1,10 @@
+# Dados do Kaggle (não entram no pacote entregue)
+*.zip
+train.csv
+test.csv
+sample_submission.csv
+
+# Ambiente local
+.venv/
+__pycache__/
+.ipynb_checkpoints/
