@@ -11,3 +11,6 @@ __pycache__/
 
 # Cópia executada gerada pelo comando do README
 executado.ipynb
+
+# HTML intermediário do relatório
+relatorio/relatorio.html

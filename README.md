@@ -13,6 +13,7 @@ O desafio do Kaggle [Spaceship Titanic](https://www.kaggle.com/competitions/spac
 | `resultados/` | Tabelas em CSV: resultados, busca de hiperparâmetros, `classification_report`, acurácia por segmento, importância dos atributos e testes estatísticos |
 | `figuras/` | Gráficos em PNG usados no relatório |
 | `requirements.txt` | Versões das bibliotecas usadas |
+| `relatorio/` | Relatório em Markdown (`relatorio.md`) e o script `gerar_pdf.py`, que gera o PDF com o Edge ou o Chrome |
 
 Os dados do Kaggle (`spaceship-titanic.zip`) não fazem parte do repositório, porque as regras da competição não permitem redistribuí-los. Baixe o ZIP na aba *Data* da competição.
 
